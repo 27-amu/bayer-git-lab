@@ -1,0 +1,5 @@
+# Update these with real owners/teams in your org.
+# Paths on the left, GitHub usernames or teams on the right.
+*       @your-org/backend-team
+app/**  @your-org/data-team
+tests/** @your-org/qa-team
